@@ -1,0 +1,10 @@
+# macOS junk
+.DS_Store
+
+# Arduino build artifacts
+*.elf
+*.hex
+*.bin
+
+# Editor temp files
+*~
